@@ -1,0 +1,1898 @@
+fileFormatVersion: 2
+guid: 7fffeee9d63f43c439c47d762642d4c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 952040887094398405
+    second: bg_stars_0
+  - first:
+      213: 4233157002091444583
+    second: bg_stars_1
+  - first:
+      213: 2037000593559332772
+    second: bg_stars_2
+  - first:
+      213: 4583427740645658645
+    second: bg_stars_3
+  - first:
+      213: 3638005845603798296
+    second: bg_stars_4
+  - first:
+      213: 3343363153544493431
+    second: bg_stars_5
+  - first:
+      213: 5468976421310490615
+    second: bg_stars_6
+  - first:
+      213: 1015499095602837425
+    second: bg_stars_7
+  - first:
+      213: -541472484759948757
+    second: bg_stars_8
+  - first:
+      213: 5750375560229826175
+    second: bg_stars_9
+  - first:
+      213: 2431055165462791434
+    second: bg_stars_10
+  - first:
+      213: -5789254852393463427
+    second: bg_stars_11
+  - first:
+      213: 1255125081709650696
+    second: bg_stars_12
+  - first:
+      213: 3504102957383504183
+    second: bg_stars_13
+  - first:
+      213: -7298386282096187914
+    second: bg_stars_14
+  - first:
+      213: 1700288806752275943
+    second: bg_stars_15
+  - first:
+      213: -464908365811591245
+    second: bg_stars_16
+  - first:
+      213: 7289054147857455778
+    second: bg_stars_17
+  - first:
+      213: 2245333006039433790
+    second: bg_stars_18
+  - first:
+      213: 8954745836658333383
+    second: bg_stars_19
+  - first:
+      213: -1602368483624471808
+    second: bg_stars_20
+  - first:
+      213: 2698344531088073904
+    second: bg_stars_21
+  - first:
+      213: 1866604944780669511
+    second: bg_stars_22
+  - first:
+      213: 7836471263211077694
+    second: bg_stars_23
+  - first:
+      213: 1997436656850553479
+    second: bg_stars_24
+  - first:
+      213: 736386579798692249
+    second: bg_stars_25
+  - first:
+      213: 9034511690583114115
+    second: bg_stars_26
+  - first:
+      213: 4226932338762346886
+    second: bg_stars_27
+  - first:
+      213: 461261487067478700
+    second: bg_stars_28
+  - first:
+      213: 331937312026080064
+    second: bg_stars_29
+  - first:
+      213: 711068221122482849
+    second: bg_stars_30
+  - first:
+      213: -6087696197592731741
+    second: bg_stars_31
+  - first:
+      213: 3645653042383911165
+    second: bg_stars_32
+  - first:
+      213: -859961293557597770
+    second: bg_stars_33
+  - first:
+      213: -2804752803462729816
+    second: bg_stars_34
+  - first:
+      213: -6774369887693921237
+    second: bg_stars_35
+  - first:
+      213: -5358337315511511733
+    second: bg_stars_36
+  - first:
+      213: -264037506602028149
+    second: bg_stars_37
+  - first:
+      213: -7852401754828837968
+    second: bg_stars_38
+  - first:
+      213: 879266350923196410
+    second: bg_stars_39
+  - first:
+      213: -3546383259019077239
+    second: bg_stars_40
+  - first:
+      213: 4939271409507109465
+    second: bg_stars_41
+  - first:
+      213: -7318452952891161995
+    second: bg_stars_42
+  - first:
+      213: -5725804278335310616
+    second: bg_stars_43
+  - first:
+      213: -6730904714989466842
+    second: bg_stars_44
+  - first:
+      213: 488902794040917439
+    second: bg_stars_45
+  - first:
+      213: -167742592880931138
+    second: bg_stars_46
+  - first:
+      213: -2640403446350477132
+    second: bg_stars_47
+  - first:
+      213: 7093813846571515550
+    second: bg_stars_48
+  - first:
+      213: -2029336051282145825
+    second: bg_stars_49
+  - first:
+      213: 785592350757154829
+    second: bg_stars_50
+  - first:
+      213: -2007089141177848533
+    second: bg_stars_51
+  - first:
+      213: -938541756239421369
+    second: bg_stars_52
+  - first:
+      213: -1015304159287526957
+    second: bg_stars_53
+  - first:
+      213: 15893686276189573
+    second: bg_stars_54
+  - first:
+      213: -633874740994725111
+    second: bg_stars_55
+  - first:
+      213: -8538950155948729696
+    second: bg_stars_56
+  - first:
+      213: -1242034385654412435
+    second: bg_stars_57
+  - first:
+      213: 3054334474438316484
+    second: bg_stars_58
+  - first:
+      213: -8716579022600517157
+    second: bg_stars_59
+  - first:
+      213: 7085014096320835543
+    second: bg_stars_60
+  - first:
+      213: -6337618884535206757
+    second: bg_stars_61
+  - first:
+      213: -2537972402873344467
+    second: bg_stars_62
+  - first:
+      213: -7798418495768914740
+    second: bg_stars_63
+  - first:
+      213: -487756296302765547
+    second: bg_stars_64
+  - first:
+      213: -8457205476236106599
+    second: bg_stars_65
+  - first:
+      213: -2842086610055885480
+    second: bg_stars_66
+  - first:
+      213: 8601685353385962762
+    second: bg_stars_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25.6
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg_stars_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 499
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdc8e68424563d00800000000000000
+      internalID: 952040887094398405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 497
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7693e1c7dd13fba30800000000000000
+      internalID: 4233157002091444583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 344
+        width: 66
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a72d525f31e44c10800000000000000
+      internalID: 2037000593559332772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 481
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5101bdefe3b9b9f30800000000000000
+      internalID: 4583427740645658645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 490
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d4206aa0bcc7230800000000000000
+      internalID: 3638005845603798296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_5
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 359
+        width: 30
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77936220313066e20800000000000000
+      internalID: 3343363153544493431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_6
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 460
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7e23d4415b5eb40800000000000000
+      internalID: 5468976421310490615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 292
+        width: 104
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7332f0c07c71e00800000000000000
+      internalID: 1015499095602837425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_8
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 441
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b223c3ad4ad4c78f0800000000000000
+      internalID: -541472484759948757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_9
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 434
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e2690fa107dcf40800000000000000
+      internalID: 5750375560229826175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_10
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 411
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05c9ceeac7dcb120800000000000000
+      internalID: 2431055165462791434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 370
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7191e0726f68afa0800000000000000
+      internalID: -5789254852393463427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 357
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803acf3ac991b6110800000000000000
+      internalID: 1255125081709650696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_13
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 366
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7315d3ff21311a030800000000000000
+      internalID: 3504102957383504183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_14
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 388
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5a21e485ce6ba90800000000000000
+      internalID: -7298386282096187914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_15
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edca0649a3a89710800000000000000
+      internalID: 1700288806752275943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_16
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 385
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b751b2fd405c89f0800000000000000
+      internalID: -464908365811591245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_17
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 354
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa91afd02ce72560800000000000000
+      internalID: 7289054147857455778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_18
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 343
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32c0730976092f10800000000000000
+      internalID: 2245333006039433790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 331
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c69de7e4e5a54c70800000000000000
+      internalID: 8954745836658333383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_20
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 334
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00338469a5e33c9e0800000000000000
+      internalID: -1602368483624471808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 303
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b46f19fd02727520800000000000000
+      internalID: 2698344531088073904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_22
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 321
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742b3adbe4387e910800000000000000
+      internalID: 1866604944780669511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_23
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 282
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30c040381db0cc60800000000000000
+      internalID: 7836471263211077694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_24
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 283
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78acbe87e0258bb10800000000000000
+      internalID: 1997436656850553479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_25
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 272
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991144a51bb283a00800000000000000
+      internalID: 736386579798692249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_26
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 294
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38102540488016d70800000000000000
+      internalID: 9034511690583114115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_27
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 287
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6817a8d119419aa30800000000000000
+      internalID: 4226932338762346886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_28
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 257
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caab93de0eab66600800000000000000
+      internalID: 461261487067478700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_29
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 225
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04333030a374b9400800000000000000
+      internalID: 331937312026080064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_30
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 270
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2131b97c83ed900800000000000000
+      internalID: 711068221122482849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_31
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af2df1ff88248ba0800000000000000
+      internalID: -6087696197592731741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_32
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 218
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df87d956026f79230800000000000000
+      internalID: 3645653042383911165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_33
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 228
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9f9e082cdc014f0800000000000000
+      internalID: -859961293557597770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_34
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 140
+        width: 35
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afa2da7f248319d0800000000000000
+      internalID: -2804752803462729816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_35
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 233
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24a6e2ba7a9cf1a0800000000000000
+      internalID: -6774369887693921237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_36
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 218
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45573ae99c53a5b0800000000000000
+      internalID: -5358337315511511733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_37
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 224
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b833b936943f55cf0800000000000000
+      internalID: -264037506602028149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_38
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 182
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbe5c1353aa60390800000000000000
+      internalID: -7852401754828837968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_39
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 214
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af72bbd6618c33c00800000000000000
+      internalID: 879266350923196410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_40
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 188
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98996c82737b8cec0800000000000000
+      internalID: -3546383259019077239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_41
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 205
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a0ae47d21db8440800000000000000
+      internalID: 4939271409507109465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_42
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572838d60d1af6a90800000000000000
+      internalID: -7318452952891161995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_43
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 137
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e47960785bd980b0800000000000000
+      internalID: -5725804278335310616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 91
+        width: 87
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b0d06d2d50792a0800000000000000
+      internalID: -6730904714989466842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_45
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 120
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd3188308ee8c600800000000000000
+      internalID: 488902794040917439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_46
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 108
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe01a1200f0cadf0800000000000000
+      internalID: -167742592880931138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_47
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 82
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b800941e076b5bd0800000000000000
+      internalID: -2640403446350477132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_48
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 99
+        width: 10
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e74abdb1a427260800000000000000
+      internalID: 7093813846571515550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_49
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 82
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd0f6dfc9956d3e0800000000000000
+      internalID: -2029336051282145825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_50
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 65
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00f42da41cf6ea00800000000000000
+      internalID: 785592350757154829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_51
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 76
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dec836f036524e0800000000000000
+      internalID: -2007089141177848533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_52
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 34
+        width: 43
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7406a7cce31a9f2f0800000000000000
+      internalID: -938541756239421369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_53
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 24
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9b0b61f3ae8e1f0800000000000000
+      internalID: -1015304159287526957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_54
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 43
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58de9a43937783000800000000000000
+      internalID: 15893686276189573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_55
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 45
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90baaee08460437f0800000000000000
+      internalID: -633874740994725111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_56
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 40
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aad8ef031e8f7980800000000000000
+      internalID: -8538950155948729696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_57
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 22
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b8f3c8e4863cee0800000000000000
+      internalID: -1242034385654412435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_58
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 30
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1102e950d236a20800000000000000
+      internalID: 3054334474438316484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_59
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 21
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd94645bf8d780780800000000000000
+      internalID: -8716579022600517157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_60
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 37
+        width: 70
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfa6d758c6035260800000000000000
+      internalID: 7085014096320835543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_61
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 20
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cb871e3314c08a0800000000000000
+      internalID: -6337618884535206757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_62
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e5dfcdb8f47ccd0800000000000000
+      internalID: -2537972402873344467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_63
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc49bd522b376c390800000000000000
+      internalID: -7798418495768914740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_64
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ad9e59b342b39f0800000000000000
+      internalID: -487756296302765547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_65
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 4
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99465747d68f1aa80800000000000000
+      internalID: -8457205476236106599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_66
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 0
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d89b24941ee88d0800000000000000
+      internalID: -2842086610055885480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg_stars_67
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 10
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d204651435f5770800000000000000
+      internalID: 8601685353385962762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg_stars_0: 952040887094398405
+      bg_stars_1: 4233157002091444583
+      bg_stars_10: 2431055165462791434
+      bg_stars_11: -5789254852393463427
+      bg_stars_12: 1255125081709650696
+      bg_stars_13: 3504102957383504183
+      bg_stars_14: -7298386282096187914
+      bg_stars_15: 1700288806752275943
+      bg_stars_16: -464908365811591245
+      bg_stars_17: 7289054147857455778
+      bg_stars_18: 2245333006039433790
+      bg_stars_19: 8954745836658333383
+      bg_stars_2: 2037000593559332772
+      bg_stars_20: -1602368483624471808
+      bg_stars_21: 2698344531088073904
+      bg_stars_22: 1866604944780669511
+      bg_stars_23: 7836471263211077694
+      bg_stars_24: 1997436656850553479
+      bg_stars_25: 736386579798692249
+      bg_stars_26: 9034511690583114115
+      bg_stars_27: 4226932338762346886
+      bg_stars_28: 461261487067478700
+      bg_stars_29: 331937312026080064
+      bg_stars_3: 4583427740645658645
+      bg_stars_30: 711068221122482849
+      bg_stars_31: -6087696197592731741
+      bg_stars_32: 3645653042383911165
+      bg_stars_33: -859961293557597770
+      bg_stars_34: -2804752803462729816
+      bg_stars_35: -6774369887693921237
+      bg_stars_36: -5358337315511511733
+      bg_stars_37: -264037506602028149
+      bg_stars_38: -7852401754828837968
+      bg_stars_39: 879266350923196410
+      bg_stars_4: 3638005845603798296
+      bg_stars_40: -3546383259019077239
+      bg_stars_41: 4939271409507109465
+      bg_stars_42: -7318452952891161995
+      bg_stars_43: -5725804278335310616
+      bg_stars_44: -6730904714989466842
+      bg_stars_45: 488902794040917439
+      bg_stars_46: -167742592880931138
+      bg_stars_47: -2640403446350477132
+      bg_stars_48: 7093813846571515550
+      bg_stars_49: -2029336051282145825
+      bg_stars_5: 3343363153544493431
+      bg_stars_50: 785592350757154829
+      bg_stars_51: -2007089141177848533
+      bg_stars_52: -938541756239421369
+      bg_stars_53: -1015304159287526957
+      bg_stars_54: 15893686276189573
+      bg_stars_55: -633874740994725111
+      bg_stars_56: -8538950155948729696
+      bg_stars_57: -1242034385654412435
+      bg_stars_58: 3054334474438316484
+      bg_stars_59: -8716579022600517157
+      bg_stars_6: 5468976421310490615
+      bg_stars_60: 7085014096320835543
+      bg_stars_61: -6337618884535206757
+      bg_stars_62: -2537972402873344467
+      bg_stars_63: -7798418495768914740
+      bg_stars_64: -487756296302765547
+      bg_stars_65: -8457205476236106599
+      bg_stars_66: -2842086610055885480
+      bg_stars_67: 8601685353385962762
+      bg_stars_7: 1015499095602837425
+      bg_stars_8: -541472484759948757
+      bg_stars_9: 5750375560229826175
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
